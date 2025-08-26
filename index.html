@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallerry</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1 class="title">Image Gallery</h1>
+
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('people')">People</button>
+  </div>
+
+  <div class="gallery">
+  <div class="gallery-item" data-category="nature">
+    <img src="images/1.jpg" alt="Nature 1" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="city">
+    <img src="images/2.jpg" alt="City 1" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/3.jpg" alt="People 1" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="nature">
+    <img src="images/4.jpg" alt="Nature 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="city">
+    <img src="images/5.jpg" alt="City 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/6.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/7.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/8.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/9.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/10.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/11.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+<div class="gallery-item" data-category="people">
+    <img src="images/12.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/13.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/14.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/15.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/16.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/17.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/18.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/19.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/20.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/21.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/22.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/23.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/24.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/25.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/26.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/27.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/28.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/29.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/30.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/31.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+
+  <div class="gallery-item" data-category="people">
+    <img src="images/32.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+  <div class="gallery-item" data-category="people">
+    <img src="images/33.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+<div class="gallery-item" data-category="people">
+    <img src="images/34.jpg" alt="People 2" onclick="openLightbox(this)">
+  </div>
+
+</div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div class="lightbox-nav">
+      <button onclick="changeImage(-1)">&#10094;</button>
+      <button onclick="changeImage(1)">&#10095;</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
